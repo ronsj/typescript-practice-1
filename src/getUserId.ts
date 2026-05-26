@@ -9,6 +9,12 @@ export interface User {
    * - 'super-admin'
    */
   role: 'admin' | 'user' | 'super-admin'; // Union type
+  posts: Array<Post>;
+}
+
+export interface Post {
+  id: number;
+  title: string;
 }
 
 export const getUserId = (user: User) => {
