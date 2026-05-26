@@ -21,29 +21,29 @@ export const getName2 = (first: string, last?: string) => {
 
 it('Should work with just the first name', () => {
   const name = getName({
-    first: 'Matt',
+    first: 'Ron',
   });
 
-  expect(name).toEqual('Matt');
+  expect(name).toEqual('Ron');
 });
 
 it('Should work with the first and last name', () => {
   const name = getName({
-    first: 'Matt',
-    last: 'Pocock',
+    first: 'Ron',
+    last: 'San Jose',
   });
 
   expect(name).toEqual('Ron San Jose');
 });
 
 it('Should work with just the first name', () => {
-  const name = getName2('Matt');
+  const name = getName2('Ron');
 
-  expect(name).toEqual('Matt');
+  expect(name).toEqual('Ron');
 });
 
 it('Should work with the first and last name', () => {
-  const name = getName2('Matt', 'Pocock');
+  const name = getName2('Ron', 'San Jose');
 
   expect(name).toEqual('Ron San Jose');
 });
