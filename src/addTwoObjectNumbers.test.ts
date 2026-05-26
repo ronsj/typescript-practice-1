@@ -1,7 +1,7 @@
-import { expect, it } from "vitest";
-import { addTwoObjectNumbers } from "./addTwoObjectNumbers";
+import { expect, it } from 'vitest';
+import { addTwoObjectNumbers } from './addTwoObjectNumbers';
 
-it("Should add the two numbers together", () => {
+it('Should add the two numbers together', () => {
   expect(
     addTwoObjectNumbers({
       first: 2,
