@@ -1,5 +1,5 @@
-import { expect, it } from "vitest";
-import { getUserId, type User } from "./getUserId";
+import { expect, it } from 'vitest';
+import { getUserId, type User } from './getUserId';
 
 /**
  * How do we ensure that defaultUser is of type User
@@ -7,11 +7,11 @@ import { getUserId, type User } from "./getUserId";
  */
 const defaultUser: User = {
   id: 1,
-  firstName: "Ron",
-  lastName: "San Jose",
-  isAdmin: true,
+  firstName: 'Ron',
+  lastName: 'San Jose',
+  role: 'admin',
 };
 
-it("Should get the user id", () => {
+it('Should get the user id', () => {
   expect(getUserId(defaultUser)).toEqual(1);
 });
